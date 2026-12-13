@@ -1,0 +1,14 @@
+Feature Name: User Login
+
+User Story:
+
+As a registered user,
+I want to login using my email and password,
+So that I can access my account.
+
+Acceptance Criteria:
+
+1. User can enter email address.
+2. User can enter password.
+3. Valid credentials allow login.
+4. Invalid credentials show an error message
