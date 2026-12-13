@@ -1,0 +1,16 @@
+Card Serial: T-02
+
+Feature Name: Parcel Booking
+
+User Story:
+
+As a sender,
+I want to book a parcel by providing receiver details,
+So that I can send my parcel to the receiver.
+
+Acceptance Criteria:
+
+1. Sender can enter receiver name.
+2. Sender can enter receiver phone number.
+3. Sender can enter delivery address.
+4. System generates a unique tracking ID.
